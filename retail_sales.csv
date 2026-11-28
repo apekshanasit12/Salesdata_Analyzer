@@ -1,0 +1,31 @@
+Date,Product,Category,Price,Quantity Sold,Total Sales
+2025-01-03,Laptop,Electronics,55000,2,110000
+2025-01-05,Headphones,Electronics,1800,8,14400
+2025-01-08,T-Shirt,Clothing,700,12,8400
+2025-01-10,Jeans,Clothing,1600,5,8000
+2025-01-13,Coffee Maker,Home Appliances,3200,3,9600
+2025-01-16,Blender,Home Appliances,2400,4,9600
+2025-01-19,Laptop,Electronics,55000,1,55000
+2025-01-22,Headphones,Electronics,1800,6,10800
+2025-01-25,T-Shirt,Clothing,700,10,7000
+2025-01-28,Jeans,Clothing,1600,7,11200
+2025-02-02,Coffee Maker,Home Appliances,3200,2,6400
+2025-02-05,Blender,Home Appliances,2400,6,14400
+2025-02-08,Laptop,Electronics,55000,3,165000
+2025-02-11,Headphones,Electronics,1800,10,18000
+2025-02-14,T-Shirt,Clothing,700,15,10500
+2025-02-17,Jeans,Clothing,1600,8,12800
+2025-02-20,Coffee Maker,Home Appliances,3200,4,12800
+2025-02-23,Blender,Home Appliances,2400,5,12000
+2025-02-26,Laptop,Electronics,55000,1,55000
+2025-03-01,Headphones,Electronics,1800,7,12600
+2025-03-04,T-Shirt,Clothing,700,9,6300
+2025-03-07,Jeans,Clothing,1600,6,9600
+2025-03-10,Coffee Maker,Home Appliances,3200,3,9600
+2025-03-13,Blender,Home Appliances,2400,8,19200
+2025-03-16,Laptop,Electronics,55000,2,110000
+2025-03-19,Headphones,Electronics,1800,9,16200
+2025-03-22,T-Shirt,Clothing,700,11,7700
+2025-03-25,Jeans,Clothing,1600,4,6400
+2025-03-28,Coffee Maker,Home Appliances,3200,5,16000
+2025-03-30,Blender,Home Appliances,2400,7,16800
